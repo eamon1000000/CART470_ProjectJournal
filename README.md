@@ -1,26 +1,32 @@
-# Week 9
+# Week 10
 
-## Second round of feedback on pull requests
+## Regaining Momentum
 
-This week Gabriel left two more comments on my first pull request. It's still the only one he's looked at so far, so things are moving a bit slower than I anticipated, or understood was necessary, but the feedback has been useful.
+This week it feels like we made a lot of really strong progress. Last class, we had a good in-person meeting with Gabriel, where he gave us a clear and specific outline for our next steps in the development of this project. He merged all three of the PRs that I made last week, and was happy with them; he also provided us with a couple of little issues to continue to work on relating to things like parameter ranges for sound effects, improper link clicks and simple user accesibility features. 
 
-His first comment was about the LFO on the filters. In the score file, it wasn't clear that the LFO was changing the frequency, so I moved it under the key for frequency itself, the way he suggested to me. His second question was why the score has both an `effects` key and an `effectEvents` key in the score. I kept them separate because it makes more sense to me that way, where the effects one sets up each group's effect chain and the effectEvents programs the changes it over time, so I added a line to the read me to make it understood, but also shared my openness to change it if he wants it to be different.
+### Simulator
 
-While going through his comments, I realized that it was difficult to actually create an effect change as a user in our current form. The dropdown was empty unless you had already added effects further up the page,which  I reworked so you pick an effect and then one of its settings, and it shows what value you're changing from in the initial setup. If there are no effects yet, it tells you to add them above.
+During our meeting, he also requested that we create some sort of testing environment, using the Electron app framework. 
 
-### Reworked effect changes area in the score editor
-<img width="1020" height="1146" alt="Screenshot 2026-11-17 212855" src="https://github.com/user-attachments/assets/dd2e98f0-c098-45f4-9309-1685ab234f91" />
+I made a simple proof of concept wire-frame to understand the necessary componenets and user flow, and then Leah and I worked on it together. Its basically a simple multi-client emulator, that you can paste the server/room link into, and use as a simulated phone orchestra. He also ask you be able to select which audio output channel the audio goes to, per client, which we also implemented.  
 
-I pushed everything and emailed Gabriel explaining the changes and my reasoning, however I'm still feeling a bit out of the loop on what he wants. 
+We now have a downloadable .exe (for windows) file and are hoping to get the .dmg (mac) on this week built, and some feedback from gabriel. 
 
-As we move into the last three weeks of this project, I think it will be important to maintainn an open line of communication with him, if he wants this project finalized. To clarify exact details, I will try to meet with him during his sound class as well next week to udnerstand the more precise use cases of the software. 
+### wireframe
 
-Now I'm switching back to our own version of the project and porting some of his features into our version.
+<img width="960" height="540" alt="add cleint instance" src="https://github.com/user-attachments/assets/9fcee27b-92ff-4611-8bb3-36484fb1b890" />
 
-The live timeline and playback preview he has is a really useful feature, so I'm porting it into our JSON form. We already have a basic preview, but seeing the whole score laid out visually, and hearing the drift and effects before a performance, would make it a lot easier for students to write their pieces.
+### final app (first iteration)
+<img width="2812" height="1636" alt="image" src="https://github.com/user-attachments/assets/ed27847a-66e4-43ff-a432-22badaf89c81" />
+
+Jessica and Vi cleared almost all of the issues he opened, and some other ones that we thought of, and sabrina came up with a really nice interactive UI for our version, that we are hoping to port to his version as well. We also all spent some time brainstorming ideas for how we want to present our work, and did some 'moodboarding' with the idea of using the holodeck as our presentation space.
+
+Overall I think we are gaining some more motivation on the project, and I am looking forward to continuing to work on the project. It's exciting!
+
+
 
 ## Next Step
-[Week 10: ?](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-10)
+[Week 11: ?](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-11)
 
 ## Table of Contents
 [Week 2: Project Brief](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-2)
@@ -38,3 +44,6 @@ The live timeline and playback preview he has is a really useful feature, so I'm
 [Week 8: Polishing and handing it over](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-8)
 
 [Week 9: Second round of feedback on pull requests](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-9)
+
+[Week 10: Regaining Momentum](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-10)
+
