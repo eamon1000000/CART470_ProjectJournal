@@ -10,7 +10,7 @@ During our meeting, he also requested that we create some sort of testing enviro
 
 I made a simple proof of concept wire-frame to understand the necessary componenets and user flow, and then Leah and I worked on it together. Its basically a simple multi-client emulator, that you can paste the server/room link into, and use as a simulated phone orchestra. He also ask you be able to select which audio output channel the audio goes to, per client, which we also implemented.  
 
-We now have a downloadable .exe (for windows) file and are hoping to get the .dmg (mac) on this week built, and some feedback from gabriel. 
+We now have a downloadable .exe (for windows) file and are hoping to get the .dmg (mac) on this week built, and are hoping to get some feedback on it from Gabriel. 
 
 ### wireframe
 
