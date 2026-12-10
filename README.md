@@ -25,7 +25,7 @@ Sabrina made the settings restore so users can go back and edit their work, and 
 As next week progresses, I will be working on the score and thinking about our exhibition set up
 
 ## Next Step
-[Week 11: ?](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-11)
+[Week 12: ?](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-12)
 
 ## Table of Contents
 [Week 2: Project Brief](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-2)
@@ -45,4 +45,7 @@ As next week progresses, I will be working on the score and thinking about our e
 [Week 9: Second round of feedback on pull requests](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-9)
 
 [Week 10: Regaining Momentum](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-10)
+
+[Week 11: Cleaning Things up](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-10)
+
 
