@@ -1,29 +1,28 @@
-# Week 10
+# Week 11
 
-## Regaining Momentum
+## Cleaning things up
 
-This week it feels like we made a lot of really strong progress. Last class, we had a good in-person meeting with Gabriel, where he gave us a clear and specific outline for our next steps in the development of this project. He merged all three of the PRs that I made last week, and was happy with them; he also provided us with a couple of little issues to continue to work on relating to things like parameter ranges for sound effects, improper link clicks and simple user accesibility features. 
+ ### Testing in a new environment
 
-### Simulator
+This week we focused on cleaning up minor bugs and testing. I attended Gabriel's 'dress rehearsal' in the visualization studio, which was the first time I was able to test the bulti-channel output feature of the simulator app; and it work perfectly and sounded great in a space with better speakers. Through a couple different audio tests we learned that the phones provide crisp high frequency that results in an obvious perception of the location of the phone in relation to the rest of the speakers, which is interesting to think about when designing scores for a room where the sound will be played ono phones and speakers. We also learned that the system does not do well with large, long files, so I had to change my approach when developing our sore to use shorter sound bites rather than long arrangements. 
 
-During our meeting, he also requested that we create some sort of testing environment, using the Electron app framework. 
+### Bug fixes
+In order to try to remediate the struggle with long files, I also changed the way the phones play files, so that they play the file as it arrives, downloading only it's own sounds and not waiting for everything to download. 
 
-I made a simple proof of concept wire-frame to understand the necessary componenets and user flow, and then Leah and I worked on it together. Its basically a simple multi-client emulator, that you can paste the server/room link into, and use as a simulated phone orchestra. He also ask you be able to select which audio output channel the audio goes to, per client, which we also implemented.  
+For the simulator also, it now downloads each sound once and shares it with every simulated phone, instead of once per phone.
 
-We now have a downloadable .exe (for windows) file and are hoping to get the .dmg (mac) on this week built, and are hoping to get some feedback on it from Gabriel. 
+Phones and sound loading
 
-### wireframe
+Phones now play each sound as soon as it arrives, loading their own sounds first, instead of waiting for everything to download.
+Desktop simulator
 
-<img width="960" height="540" alt="add cleint instance" src="https://github.com/user-attachments/assets/9fcee27b-92ff-4611-8bb3-36484fb1b890" />
+Jessica made the simulator remember its settings and added creating new rooms.
 
-### final app (first iteration)
-<img width="2812" height="1636" alt="image" src="https://github.com/user-attachments/assets/ed27847a-66e4-43ff-a432-22badaf89c81" />
-
-Jessica and Vi cleared almost all of the issues he opened, and some other ones that we thought of, and sabrina came up with a really nice interactive UI for our version, that we are hoping to port to his version as well. We also all spent some time brainstorming ideas for how we want to present our work, and did some 'moodboarding' with the idea of using the holodeck as our presentation space.
-
-Overall I think we are gaining some more motivation on the project, and I am looking forward to continuing to work on the project. It's exciting!
+Sabrina made the settings restore so users can go back and edit their work, and the app now starts in a default state.
 
 
+### Still working
+As next week progresses, I will be working on the score and thinking about our exhibition set up
 
 ## Next Step
 [Week 11: ?](https://github.com/eamon1000000/CART470_ProjectJournal/tree/Week-11)
